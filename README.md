@@ -230,3 +230,9 @@ ${\textsf{\color{#6495ED} Puppetdove art!! Some from me, some from friends!}}$
 <p align="center">
   <img width="300" src="https://github.com/PuppetDove/PuppetDove/blob/15346b74cfc3a4290b50be0d5fb8f5e1dda4f76c/serlsv9omwydam3.webp">
 </p>
+<p align="center">
+  <img width="300" src="https://github.com/PuppetDove/PuppetDove/blob/2f44402c30d6107a225c45c68c97cf6345a7be31/Untitled69_20261128033855%20(1).webp">
+</p>
+<p align="center">
+  <img width="300" src="https://github.com/PuppetDove/PuppetDove/blob/2f44402c30d6107a225c45c68c97cf6345a7be31/Untitled25_20261208145629.webp">
+</p>
